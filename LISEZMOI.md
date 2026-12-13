@@ -61,7 +61,7 @@ la relecture de la session par Ardour ne trouve pas ce qui a été écrit.
 | Tempo automatisé | carte de tempo, un tempo par temps |
 | Sample WAV en Ogg Vorbis (samples d'usine de FL) | décodé par ffmpeg |
 
-Non converti (dit dans le rapport) : réglages des greffons, accord fin des notes, étirement du
+Non converti (dit dans le rapport) : réglages des VST2 et des effets natifs, accord fin des notes, étirement du
 sampler, glissés (slide), Patcher (contenu listé), envois de FL (Fruity Send), polarité/échange
 L-R des inserts, effets d'un canal (Sampler : enveloppes, filtres), automation hors de la liste
 ci-dessous.

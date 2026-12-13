@@ -50,7 +50,7 @@ def extract_zip(path: Path, dest: Path) -> Path:
 def parse_args(argv):
     ap = argparse.ArgumentParser(
         description="Convertit un projet FL Studio 21 en session Ardour (greffons libres).")
-    ap.add_argument("project", type=Path, help="projet .flp, ou .zip exporte par FL "
+    ap.add_argument("project", type=Path, nargs="?", help="projet .flp, ou .zip exporte par FL "
                     "(File > Export > Project data files)")
     ap.add_argument("-o", "--output", type=Path,
                     help="dossier de la session Ardour a creer (ne doit pas exister)")
@@ -133,6 +133,9 @@ def run(args, env_tmp: Path) -> int:
         for p in sorted(plugins, key=lambda p: (p.type_name, p.name.lower())):
             say(f"{p.type_name:5} {'instr.' if p.instrument else '      '} {p.name}  [{p.uid}]")
         return 0
+    if args.project is None:
+        say("ERREUR : donner le projet .flp ou .zip")
+        return 2
     if not args.dry_run and args.output is None:
         say("ERREUR : donner le dossier de la session avec -o")
         return 2
