@@ -4,6 +4,10 @@ Convertit la structure d'un projet FL Studio 21 (`.flp`, ou `.zip` exporté par 
 Ardour, en remplaçant les effets natifs de FL par des greffons libres. Python 3.9+, sans
 dépendance ; fonctionne sous Windows et Linux (macOS non essayé).
 
+Licence : GPL 3 ou ultérieure (`LICENSE`). Projet indépendant, sans lien avec Image-Line ;
+FL Studio et Fruity sont des marques d'Image-Line. Le format FLP, non documenté, est lu
+d'après les descriptions de PyFLP (GPL 3) et de FLPKit, pour l'interopérabilité.
+
 ## Prérequis
 
 - **Ardour 8 ou plus**, avec son interpréteur `ardourN-lua` (`ardour8-lua.exe` dans
